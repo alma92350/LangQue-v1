@@ -1,0 +1,42 @@
+<!--
+Copyright (c) 2026 Ly Thanh Phan. All rights reserved.
+
+This game may be played in a web browser. No permission is granted to
+copy, modify, redistribute, host, sell, or create derivative works from
+the code, art, audio, text, or any other part of this game, in whole or
+in part, without prior written permission from the copyright holder.
+Third-party notices: see the in-game Credits screen
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Làng Quê</title>
+<style>
+#bootfail{position:fixed;z-index:100;left:0;right:0;top:0;box-sizing:border-box;padding:1em 1.4em;background:#f4ecd8;color:#222;font:16px/1.5 system-ui,sans-serif;text-align:center;visibility:hidden;animation:lqfail 0s 8s forwards}
+#bootfail[hidden]{display:none}
+@keyframes lqfail{to{visibility:visible}}
+</style>
+<script defer src="boot.44110a5f46.js"></script>
+<script defer src="js/style.84b4d2889f.js"></script>
+<script defer src="js/rules.950fda3da8.js"></script>
+<script defer src="js/words.5e2d9b2600.js"></script>
+<script defer src="js/art-base.870cba9055.js"></script>
+<script defer src="js/art-shared.6f33377e62.js"></script>
+<script defer src="js/art-mekong.f1a7cda6d4.js"></script>
+<script defer src="js/art-sapa.e673a22a8d.js"></script>
+<script defer src="js/art-halong.39bd7d6a79.js"></script>
+<script defer src="js/art-hue.5d4f1944c4.js"></script>
+<script defer src="js/screen.648b23d580.js"></script>
+<script defer src="js/app.8432e09a26.js"></script>
+</head>
+<body>
+<div id="shell">
+<div id="stage"><canvas id="game" aria-label="Làng Quê game"></canvas></div>
+<div id="side"></div>
+</div>
+<div id="bootfail" role="alert"><p>Some game files are missing or from another version. Extract or copy the whole folder again, or reload. Your saved game is safe.</p><p lang="vi">Một số tệp của trò chơi bị thiếu hoặc thuộc phiên bản khác. Hãy giải nén hoặc chép lại cả thư mục, hoặc tải lại trang. Trò chơi đã lưu của bạn vẫn an toàn.</p></div>
+</body>
+</html>
